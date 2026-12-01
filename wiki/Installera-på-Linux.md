@@ -62,3 +62,8 @@ Om `herald` inte hittas, använd `~/.local/bin/herald`. Bakgrundslogg: `journalc
 
 **Steam Deck:** installera från **skrivbordsläget** (Desktop Mode; terminalen heter Konsole). Om bakgrundstjänsten
 fortsätter köra i spelläget (Game Mode) är inte testat än. Säg till om inga kort dyker upp där.
+
+## Tapestry
+
+Tapestry är en vanlig addon: följ *Vanliga addons* ovan med [Tapestry-Linux.zip](https://github.com/CrissZollo/wow-addons/releases/download/Tapestry-v1.0.0/Tapestry-Linux.zip).
+I spelet klickar du på kartknappen vid minikartan eller skriver `/tapestry`. Se [[Tapestry på svenska]].

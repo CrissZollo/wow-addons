@@ -6,6 +6,7 @@ and follow its guide.
 | Addon | What it does | Windows | Linux (Wine / Proton) | Guide |
 |---|---|---|---|---|
 | **Herald** | Posts your first kills, boss kills, enemy players, level milestones and progress reports (gear, stats, gold) to a Discord channel | [Download](https://github.com/CrissZollo/wow-addons/releases/download/Herald-v1.1.1/Herald-Windows.zip) | [Download](https://github.com/CrissZollo/wow-addons/releases/download/Herald-v1.1.1/Herald-Linux.zip) | [Read me](Herald/README.md) |
+| **Tapestry** | Quest completion as pictures: every storyline, zone and dungeon is a map painting that weaves into colour, one piece per quest you hand in | [Download](https://github.com/CrissZollo/wow-addons/releases/download/Tapestry-v1.0.0/Tapestry-Windows.zip) | [Download](https://github.com/CrissZollo/wow-addons/releases/download/Tapestry-v1.0.0/Tapestry-Linux.zip) | [Read me](Tapestry/README.md) |
 
 All versions are on the [releases page](https://github.com/CrissZollo/wow-addons/releases).
 

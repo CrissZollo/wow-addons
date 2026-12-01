@@ -34,3 +34,12 @@
 | Linux: `herald: command not found` | Use `~/.local/bin/herald`, or add `~/.local/bin` to your PATH |
 
 Still stuck? Ask in the group's Discord and include what the background log says.
+
+## Tapestry
+
+| Problem | Fix |
+|---|---|
+| No minimap button | Type `/tapestry minimap` to show it again. `/tapestry` opens the window either way |
+| A picture is empty or plain brown | The game didn't give the addon that zone's map painting. Report which chapter it is |
+| A quest I did isn't counted | Tapestry asks the game which quests you've finished. If the quest has another version (a different starting point), tell us its name |
+| A storyline is missing | The chapters are hand-picked. Ask for it: new chapters arrive with the automatic updates |

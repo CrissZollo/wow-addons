@@ -34,3 +34,12 @@
 | Linux: `herald: command not found` | Använd `~/.local/bin/herald`, eller lägg till `~/.local/bin` i din PATH |
 
 Kommer du inte vidare? Fråga i gängets Discord och ta med vad bakgrundsloggen säger.
+
+## Tapestry
+
+| Problem | Lösning |
+|---|---|
+| Ingen knapp vid minikartan | Skriv `/tapestry minimap` för att visa den igen. `/tapestry` öppnar fönstret ändå |
+| En bild är tom eller bara brun | Spelet gav inte addonen målningen för det området. Säg till vilket kapitel det gäller |
+| Ett uppdrag jag gjort räknas inte | Tapestry frågar spelet vilka uppdrag du är klar med. Finns uppdraget i en annan version (en annan startpunkt), säg till vad det heter |
+| En berättelse saknas | Kapitlen är handplockade. Önska den, så kommer nya kapitel med de automatiska uppdateringarna |

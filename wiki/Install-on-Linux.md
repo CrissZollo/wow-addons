@@ -62,3 +62,8 @@ If `herald` isn't found, use `~/.local/bin/herald`. Background log: `journalctl 
 
 **Steam Deck:** install from **Desktop Mode** (Konsole is the terminal). Whether the background service keeps
 running in Game Mode hasn't been tested yet. If posts don't appear there, report it.
+
+## Tapestry
+
+Tapestry is a plain addon: follow *Plain addons* above with [Tapestry-Linux.zip](https://github.com/CrissZollo/wow-addons/releases/download/Tapestry-v1.0.0/Tapestry-Linux.zip).
+In the game, click the map button at the minimap or type `/tapestry`. See [[Tapestry]].

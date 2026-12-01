@@ -19,6 +19,10 @@ on your PC: the helper programs some addons come with (currently: Herald), and t
 | Background log | `%APPDATA%\Herald\watcher.log` | `journalctl --user -u herald` |
 | Tested | Under Wine only, not on a real Windows PC yet | Arch Linux + Heroic, with test data |
 
+## Tapestry
+
+No differences: it works the same on Windows and Linux. It's an ordinary in-game addon with no helper program.
+
 ## Automatic updates
 
 | | Windows | Linux (Wine / Proton) |

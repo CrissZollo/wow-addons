@@ -46,3 +46,8 @@ File Explorer's address bar to open it.
 
 **Updating:** automatic, see [[Automatic Updates]]. Keep the folder where it is: Herald runs from it, and the
 updater keeps it up to date.
+
+## Tapestry
+
+Tapestry is a plain addon: follow *Plain addons* above with [Tapestry-Windows.zip](https://github.com/CrissZollo/wow-addons/releases/download/Tapestry-v1.0.0/Tapestry-Windows.zip).
+In the game, click the map button at the minimap or type `/tapestry`. See [[Tapestry]].

@@ -13,6 +13,7 @@
 
 *Addons*
 - [[Herald]]
+- [[Tapestry]]
 
 ---
 
@@ -27,6 +28,7 @@
 
 *Addons*
 - [[Herald på svenska]]
+- [[Tapestry på svenska]]
 
 ---
 

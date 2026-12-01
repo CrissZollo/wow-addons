@@ -47,3 +47,8 @@ adressfältet i Utforskaren för att öppna mappen.
 
 **Uppdatera:** sker automatiskt, se [[Automatiska uppdateringar]]. Låt mappen ligga kvar där den är: Herald körs
 därifrån, och uppdateraren håller den uppdaterad.
+
+## Tapestry
+
+Tapestry är en vanlig addon: följ *Vanliga addons* ovan med [Tapestry-Windows.zip](https://github.com/CrissZollo/wow-addons/releases/download/Tapestry-v1.0.0/Tapestry-Windows.zip).
+I spelet klickar du på kartknappen vid minikartan eller skriver `/tapestry`. Se [[Tapestry på svenska]].

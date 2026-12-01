@@ -19,6 +19,10 @@ datorn: hjälpprogrammen som vissa addons har med sig (just nu: Herald) och Addo
 | Bakgrundslogg | `%APPDATA%\Herald\watcher.log` | `journalctl --user -u herald` |
 | Testad | Bara under Wine, inte på en riktig Windows-dator än | Arch Linux + Heroic, med testdata |
 
+## Tapestry
+
+Inga skillnader: den fungerar likadant på Windows och Linux. Det är en vanlig addon i spelet utan hjälpprogram.
+
 ## Automatiska uppdateringar
 
 | | Windows | Linux (Wine / Proton) |

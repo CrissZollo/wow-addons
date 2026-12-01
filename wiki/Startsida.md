@@ -10,6 +10,7 @@ vad du behöver och hur du får igång den på **Windows** och på **Linux**, d�
 | Addon | Vad den gör | Ladda ner (Windows) | Ladda ner (Linux) | Guide |
 |---|---|---|---|---|
 | **Herald** | Postar dina första kills, bosskills, fiendespelare, nivåmilstolpar och framstegsrapporter (utrustning, stats, guld) i vår Discord-kanal | [Herald-Windows.zip](https://github.com/CrissZollo/wow-addons/releases/download/Herald-v1.1.1/Herald-Windows.zip) | [Herald-Linux.zip](https://github.com/CrissZollo/wow-addons/releases/download/Herald-v1.1.1/Herald-Linux.zip) | [[Herald på svenska]] |
+| **Tapestry** | Avklarade uppdrag som bilder: varje berättelse, område och dungeon är en kartmålning som vävs fram i färg, en bit per uppdrag du lämnar in | [Tapestry-Windows.zip](https://github.com/CrissZollo/wow-addons/releases/download/Tapestry-v1.0.0/Tapestry-Windows.zip) | [Tapestry-Linux.zip](https://github.com/CrissZollo/wow-addons/releases/download/Tapestry-v1.0.0/Tapestry-Linux.zip) | [[Tapestry på svenska]] |
 
 Äldre versioner finns på [releasesidan](https://github.com/CrissZollo/wow-addons/releases).
 
@@ -28,5 +29,6 @@ vad du behöver och hur du får igång den på **Windows** och på **Linux**, d�
 - [[Skillnader mellan Windows och Linux]]: det som fungerar olika på Windows och Linux
 - [[Automatiska uppdateringar]]: hur addonsen håller sig uppdaterade
 - [[Herald på svenska]]: Discord-utroparen: installation, kommandon, inställningar
+- [[Tapestry på svenska]]: avklarade uppdrag som bilder som fylls i
 - [[Webhook-länken]]: för den som sköter Discord-kanalen
 - [[Felsökning]]: när något inte fungerar
