@@ -2,7 +2,7 @@
  "format": 1,
  "updater": {
   "version": "1.0.0",
-  "tag": "Herald-v1.1.1",
+  "tag": "Tapestry-v1.0.0",
   "files": [
    {
     "src": "updater/updater.py",
@@ -56,6 +56,38 @@
      "src": "Herald/Herald.lua",
      "to": "program/Herald/Herald.lua",
      "sha256": "e024b9e386076f70424bc34545694d80875d01e80d1aed9b4ec701248c52eb73"
+    }
+   ]
+  },
+  "Tapestry": {
+   "version": "1.0.0",
+   "tag": "Tapestry-v1.0.0",
+   "notes": "First version: storylines, every zone and every dungeon as map paintings that fill in, one piece per quest",
+   "files": [
+    {
+     "src": "Tapestry/Chapters.lua",
+     "to": "addons/Tapestry/Chapters.lua",
+     "sha256": "4b98929404de7d90fce1c41c5d7c8728e34034ce2e81df0ce79136cefe310d15"
+    },
+    {
+     "src": "Tapestry/MapReveal.lua",
+     "to": "addons/Tapestry/MapReveal.lua",
+     "sha256": "f4985678aa86d39c24b58d6cd6cf10fb3a9944df914688fa0fd74dce05d3637e"
+    },
+    {
+     "src": "Tapestry/Quests.lua",
+     "to": "addons/Tapestry/Quests.lua",
+     "sha256": "8d4bc08a2086028f59cab2a2ed91f3db5c66cb66d7fe4751c8cf243ce1e8284f"
+    },
+    {
+     "src": "Tapestry/Tapestry.lua",
+     "to": "addons/Tapestry/Tapestry.lua",
+     "sha256": "d16bfe9bb45ee26afb393d97090d101cffa295799bd37373328010c284d25df6"
+    },
+    {
+     "src": "Tapestry/Tapestry.toc",
+     "to": "addons/Tapestry/Tapestry.toc",
+     "sha256": "fb806f185da1f0ae2449f1abf4aed388680385377d79b5a40db617ef0aed6663"
     }
    ]
   }
